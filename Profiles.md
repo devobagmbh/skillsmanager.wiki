@@ -46,7 +46,7 @@ Click on Certificates to manage the profile's certificate associations.
 
 Use the form to assign another certificate to the profile, the edit button to update an existing assignment or the delete button to remove an assignment.
 
-For each assignment, a file can be hosted as well containing the certificate PDF for example.
+For each assignment the timespan in which the certificate is valid for the person can be specified and a file can be hosted as well containing the certificate PDF for example.
 
 ## Project work
 
