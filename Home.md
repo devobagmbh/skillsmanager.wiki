@@ -46,7 +46,7 @@ Afterwards, find the following menu items:
 <img width="272" height="456" alt="Menu items" src="https://github.com/user-attachments/assets/e3c25acd-3fbb-4b65-9046-b57cc0acf859" />
 
 * Home - Home page
-* CV - CV exporter
+* [CV - CV exporter](./CV-Exporter)
 * Search - Skill search
 * Profiles - Profile management with Skill, Certificate, and project assignment
 * Skills - Skills management
