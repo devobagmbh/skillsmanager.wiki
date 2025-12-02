@@ -19,3 +19,13 @@ When rendering the result, the following context is supplied to the template (th
   * project_work: The [project work data](https://github.com/devobagmbh/skillsmanager/blob/main/skillsManager/models.py#L160)
   * skills: The [skills used for that project work](https://github.com/devobagmbh/skillsmanager/blob/main/skillsManager/models.py#L177)
 * skills: The assigned [skills of the profile](https://github.com/devobagmbh/skillsmanager/blob/main/skillsManager/models.py#L93), ordered by maturity level descending
+
+## Markdown
+
+Markdown support is available provided by [django-markdownify](https://github.com/erwinmatijsen/django-markdownify) by including
+
+    {% load markdownify %}
+
+at the top of the template and then using the markdownify pipe to render a text as html:
+
+    {% remarks|markdownify %}
