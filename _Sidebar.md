@@ -1,4 +1,4 @@
-* CV - CV exporter
+* [CV - CV exporter](../CV‐Exporter)
 * Search - Skill search
 * Profiles - Profile management with Skill, Certificate, and project assignment
 * Skills - Skills management
