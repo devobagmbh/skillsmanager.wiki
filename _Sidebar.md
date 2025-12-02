@@ -1,4 +1,4 @@
-* [Home](..)
+* [Home](../wiki)
 * [CV - CV exporter](./CV‐Exporter)
 * [Search - Skill search](./SkillSearch)
 * [Profiles - Profile management with Skill, Certificate, and project assignment](./Profiles)
