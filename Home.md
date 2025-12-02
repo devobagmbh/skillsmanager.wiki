@@ -47,12 +47,12 @@ Afterwards, find the following menu items:
 
 * Home - Home page
 * [CV - CV exporter](./CV‐Exporter)
-* Search - Skill search
-* Profiles - Profile management with Skill, Certificate, and project assignment
-* Skills - Skills management
-* Certificates - Certificates management
-* Projects - Customer and Project management
-* Templates - Template management for the CV exporter
+* [Search - Skill search](./SkillSearch)
+* [Profiles - Profile management with Skill, Certificate, and project assignment](./Profiles)
+* [Skills - Skills management](./Skills)
+* [Certificates - Certificates management](./Certificates)
+* [Projects - Customer and Project management](./Projects)
+* [Templates - Template management for the CV exporter](./Templates)
 
 Additionally, you will find logout and change password, depending on your authentication configuration.
 
