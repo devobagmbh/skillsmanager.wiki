@@ -10,7 +10,7 @@ Click on "Profiles" to see the list of available profiles and add a new profile:
 
 ## Profile management
 
-Use the form to create a new profile or use the Edit button to update an existing profile.
+Use the form to create a new profile, the edit button to update an existing profile or the delete button to remove a profile.
 
 <img width="1164" height="1049" alt="The edit profile view" src="https://github.com/user-attachments/assets/ff8f6390-f2d0-43ab-87a0-cd4d47d07de7" />
 
@@ -30,7 +30,7 @@ A profile can be assigned to multiple skills and for each assignment the followi
 * Favorite: Every profile can set how much the person likes to provide the skill. While a person might have expert knowledge on a specific skill, the skill could be not the favorite subject of the person. A value of 1 specifies that the person does not like to provide the skill, a value of 10 specifies that the person is very interested in the skill
 * Remarks: Additional remarks about this assignment. This is shown in the skill search and can help other people distinguish between multiple profiles having the same skill level
 
-Use the form to create a new assignment or use the Edit button to update an existing assignment.
+Use the form to create a new assignment, the edit button to update an existing assignment or the delete button to delete a skill assignment.
 
 The "+" button next to the skill selection allows to create a new skill on the fly while assigning skills. Check out the [skills documentation](./Skills) for more details.
 
@@ -44,7 +44,7 @@ Click on Certificates to manage the profile's certificate associations.
 
 <img width="1172" height="645" alt="Certificate assignments" src="https://github.com/user-attachments/assets/fc336a19-4851-4f3a-86b0-fa0a9a229734" />
 
-Use the form to assign another certificate to the profile or use the Edit button to update an existing assignment.
+Use the form to assign another certificate to the profile, the edit button to update an existing assignment or the delete button to remove an assignment.
 
 For each assignment, a file can be hosted as well containing the certificate PDF for example.
 
@@ -56,4 +56,4 @@ Skills Manager supports documenting the different projects a person has worked o
 
 Use the form to assign the profile to a new project and specify the time frame where the person was active for the project. Use the remarks field to add more details to this assignment. This can be used to document different details about the project and can be used in the CV export as well.
 
-Use the edit button to update existing project assignments.
+Use the edit button to update existing project assignments or the delete button to remove an assignment.
