@@ -32,13 +32,13 @@ A profile can be assigned to multiple skills and for each assignment the followi
 
 Use the form to create a new assignment or use the Edit button to update an existing assignment.
 
-The "+" button next to the skill selection allows to create a new skill on the fly while assigning skills.
+The "+" button next to the skill selection allows to create a new skill on the fly while assigning skills. Check out the [skills documentation](./Skills) for more details.
 
 ## Certificates
 
 Certificates are a requirement in many project situations. Vendors issue multiple certificates for different areas of knowledge.
 
-Skills Manager allows to manage these certificates and assign them to a profile.
+Skills Manager allows to manage these certificates and assign them to a profile. The certificates themselves are managed in the [certificates view](./Certificates)
 
 Click on Certificates to manage the profile's certificate associations.
 
@@ -49,3 +49,11 @@ Use the form to assign another certificate to the profile or use the Edit button
 For each assignment, a file can be hosted as well containing the certificate PDF for example.
 
 ## Project work
+
+Skills Manager supports documenting the different projects a person has worked on in their life. The projects and customers are managed in the [projects view](./Projects). Click on "Project work" to assign projects to a profile.
+
+<img width="1162" height="1109" alt="project works" src="https://github.com/user-attachments/assets/5dfbabea-b3a9-4244-9f6a-d461384ab975" />
+
+Use the form to assign the profile to a new project and specify the time frame where the person was active for the project. Use the remarks field to add more details to this assignment. This can be used to document different details about the project and can be used in the CV export as well.
+
+Use the edit button to update existing project assignments.
