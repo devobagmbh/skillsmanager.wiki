@@ -1,4 +1,4 @@
-Certificates are a requirement in many project situations. Vendors issue multiple certificates for different areas of knowledge. In the "Certificates" view you can manage the vendors issuing the certificate. Currently, this only consists of a name.
+Certificates are a requirement in many project situations. Vendors issue multiple certificates for different areas of knowledge. In the "Certificates" view you can manage the vendors issuing the certificate. Currently, this only consists of a name. The certificates can later be assigned to a profile in [the profile view](./Profiles#certificates)
 
 <img width="1162" height="439" alt="certificate vendor management" src="https://github.com/user-attachments/assets/eb14e895-5e8d-4dd1-93dc-9cc0117eab85" />
 
