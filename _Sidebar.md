@@ -1,5 +1,5 @@
-* Skills
-* Certificates
-* Profiles
-* Projects
-* CV generator
+Skills
+Certificates
+Profiles
+Projects
+CV generator
