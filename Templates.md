@@ -22,10 +22,10 @@ When rendering the result, the following context is supplied to the template (th
 
 ## Markdown
 
-Markdown support is available provided by [django-markdownify](https://github.com/erwinmatijsen/django-markdownify) by including
+Markdown support is available provided by [django-markdown-deux](https://pypi.org/project/django-markdown-deux/) by including
 
-    {% load markdownify %}
+    {% load markdown_deux_tags %}
 
 at the top of the template and then using the markdownify pipe to render a text as html:
 
-    {% remarks|markdownify %}
+    {% remarks|markdown %}
