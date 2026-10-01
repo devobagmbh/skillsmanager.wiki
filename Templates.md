@@ -4,7 +4,7 @@ Skills Manager is based on Django and uses its Jinja2 implementation to inject d
 
 Designing the templates is beyond the scope of this documentation, but please refer to the [official Django template designer documentation](https://docs.djangoproject.com/en/5.2/ref/templates/language/) for more details.
 
-To generate the PDF, [Weasyprint](https://weasyprint.org/) is used. As Weasyprint does not emulate a real browser, support for some HTML or CSS features might be missing. Additionally, only one template file is supported. If you need to load CSS or images, you need to host them your own. We recommend using inline style sheets and SVG images to be able to have one, self contained template file.
+To generate the PDF, the CV is rendered with print style optimizations and can be then printed using the Browser's print feature. Additionally, only one template file is supported. If you need to load CSS or images, you need to host them your own. We recommend using inline style sheets and SVG images to be able to have one, self contained template file.
 
 For each template, you specify its name and an optional description and the template code in raw HTML.
 
