@@ -8,6 +8,6 @@ Click on "Preview" to generate an on-the-fly HTML version of the export and disp
 
 <img width="1177" height="914" alt="Preview" src="https://github.com/user-attachments/assets/23026fe7-d095-431d-a212-0191a6f899b9" />
 
-Click on "Export" to generate a PDF.
+Click on "Export" to generate a rendered page of the CV which can be printed or saved as PDF using the browser's internal print feature. We recommend to turn off the printing of header and footers.
 
 For more details on the PDF generation and template design, check out the [template documentation](./Templates)
